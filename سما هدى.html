@@ -1,0 +1,221 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>سما هدى</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="صفحة مفاجأة رومانسية بباسورد: سما ليل ونجوم تتوصل ببعضها وتكتب اسم هدى، وكل نجمة تفتح رسالة، وفي الآخر تهنئة بالسنة الجديدة.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+/* layout: one night sky; three scenes stacked in the same place */
+:root{--sky:#0b1030;--sky2:#1d1a4a;--ink:#f4efff;--dim:#b7b0dc;--gold:#ffd98a;--rose:#ff9fbd;color-scheme:dark}
+html,body{height:100%}
+body{background:var(--sky) linear-gradient(180deg,var(--sky),var(--sky2)) fixed;color:var(--ink);font-family:Tajawal,Tahoma,sans-serif;direction:rtl;text-align:center}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+main{position:relative;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding-block:28px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));box-sizing:border-box}
+section{width:100%;max-width:520px;display:flex;flex-direction:column;align-items:center;gap:18px;animation:in 1.2s ease both}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+h1,h2{font-family:'Aref Ruqaa',serif;font-weight:700;margin:0;line-height:1.7;text-wrap:balance}
+h1{font-size:2rem}h2{font-size:1.8rem;color:var(--gold)}
+p{margin:0;font-size:1.1rem;line-height:1.9;color:var(--dim)}
+input{font:700 1.4rem Tajawal,sans-serif;text-align:center;direction:ltr;width:min(240px,100%);padding:12px;border-radius:999px;border:1px solid var(--dim);background:transparent;color:var(--ink);letter-spacing:.12em}
+button{font:700 1.1rem Tajawal,sans-serif;padding:11px 34px;border:0;border-radius:999px;background:var(--gold);color:var(--sky);cursor:pointer}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+svg{width:100%;height:auto;overflow:visible}
+.line{fill:none;stroke:var(--gold);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.1s ease}
+.line.on{stroke-dashoffset:0}
+.star{cursor:pointer;outline:0}
+.star path{fill:var(--dim);opacity:.45;transition:fill .4s,opacity .4s;transform-box:fill-box;transform-origin:center}
+.star.next path{fill:var(--ink);opacity:1;animation:pulse 1.3s ease-in-out infinite}
+.star.lit path{fill:var(--gold);opacity:1}
+.star:focus-visible circle{stroke:var(--rose)}
+@keyframes pulse{50%{transform:scale(1.6)}}
+.done svg{filter:drop-shadow(0 0 9px var(--gold))}
+#card{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(5,8,28,.72);z-index:5}
+#card div{max-width:380px;width:100%;box-sizing:border-box;background:var(--sky2);border:1px solid var(--gold);border-radius:22px;padding:26px 22px;display:flex;flex-direction:column;align-items:center;gap:16px;animation:in .5s ease both}
+#msg{font-family:'Aref Ruqaa',serif;font-size:1.45rem;color:var(--ink);white-space:pre-line}
+.love{font-family:'Aref Ruqaa',serif;font-size:2.6rem;color:var(--rose)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.moon{width:84px;height:84px;border-radius:50%;box-shadow:-20px 14px 0 0 var(--gold);transform:translate(10px,-10px);animation:float 4s ease-in-out infinite}
+@keyframes float{50%{translate:0 -12px}}
+h1{animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{text-shadow:0 0 18px var(--gold)}}
+.shake{animation:shake .4s}
+@keyframes shake{25%{translate:-10px}75%{translate:10px}}
+button{transition:transform .2s;animation:breathe 2.4s ease-in-out infinite}
+@keyframes breathe{50%{box-shadow:0 0 22px var(--gold)}}
+button:active{transform:scale(.93)}
+.love{animation:beat 1.4s ease-in-out infinite}
+@keyframes beat{15%,45%{transform:scale(1.14)}30%{transform:scale(1)}}
+.down{animation:float 1.6s ease-in-out infinite}
+article{width:100%;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;gap:14px;padding:24px 16px;border-radius:22px;background:rgba(255,255,255,.06)}
+article.show{animation:rise .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(50px) scale(.94)}}
+.orbit{display:flex;gap:18px;align-items:center;font:700 2rem 'Aref Ruqaa',serif;margin-block:14px}
+.orbit span{animation:float 3s ease-in-out infinite}.orbit span:last-child{animation-delay:-1.5s}
+.orbit b{color:var(--rose);animation:beat 1.4s infinite}
+.big{font:700 4.5rem/1.1 'Aref Ruqaa',serif;color:var(--rose)}
+.tl{list-style:none;margin:0;padding:0 18px 0 0;border-right:2px solid var(--gold);text-align:right;display:flex;flex-direction:column;gap:18px}
+.tl li{position:relative;display:flex;flex-direction:column;line-height:1.8}
+.tl li::before{content:"✦";position:absolute;right:-26px;color:var(--gold);animation:beat 1.8s infinite}
+.tl b{color:var(--gold)}
+.flips{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.flip{animation:none;background:none;padding:0;min-height:130px;perspective:700px;color:var(--ink);border-radius:16px}
+.flip i{display:grid;font-style:normal;height:100%;transform-style:preserve-3d;transition:transform .7s}
+.flip span{grid-area:1/1;display:flex;align-items:center;justify-content:center;padding:10px;border:1px solid var(--gold);border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;line-height:1.7}
+.flip span:first-child{font-size:2.2rem}
+.flip span:last-child{transform:rotateY(180deg);background:var(--sky2);font-size:1rem}
+.flip.on i{transform:rotateY(180deg)}
+details{width:100%;border:1px solid rgba(255,217,138,.4);border-radius:14px;padding:10px 14px;box-sizing:border-box}
+summary{cursor:pointer;font:700 1.3rem 'Aref Ruqaa',serif;color:var(--gold)}
+details[open] p{animation:rise .6s;margin-top:8px}
+.pr{list-style:"✨ ";margin:0;padding-right:22px;text-align:right;line-height:2.1}
+.ans{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.fx{position:fixed;z-index:9;pointer-events:none;font-size:20px;animation:fly 1.6s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--x),var(--y)) rotate(200deg);opacity:0}}
+.vow{font:400 1.45rem/2.1 'Aref Ruqaa',serif;color:var(--ink)}
+</style>
+<canvas id="bg" aria-hidden="true"></canvas>
+<main>
+<section id="lock">
+  <h1>السما دي مقفولة على حد واحد بس</h1>
+  <div class="moon" aria-hidden="true"></div>
+  <p>اكتبي الباسورد</p>
+  <form id="f" style="display:flex;flex-direction:column;align-items:center;gap:14px">
+    <input id="pw" type="text" inputmode="numeric" autocomplete="off" aria-label="الباسورد" placeholder="الباسورد">
+    <button>افتحي</button>
+    <p id="err" role="alert"></p>
+  </form>
+</section>
+<section id="ask" hidden>
+  <h1>تعرفي إن السما والنجوم<br>اتعملت لينا؟</h1>
+  <button id="go">وريني</button>
+</section>
+<section id="stars" hidden>
+  <p id="hint">دوسي على النجمة اللي بتلمع ✨</p>
+  <svg id="sv" viewBox="20 45 335 200" role="group" aria-label="نجوم بتكتب اسم هدى"></svg>
+  <div id="end" hidden style="display:flex;flex-direction:column;align-items:center;gap:18px">
+    <h2>سنة جديدة سعيدة يا روح قلب ثابت 🎆</h2>
+    <p>ولو كنت زعلتك في يوم، حقك عليا.<br>وأي غلطة غلطتها، أوعدك أتعلم منها وما أكررهاش تاني.</p>
+    <div class="love">بحبك ❤️</div>
+    <p>تقدري تدوسي على أي نجمة وتقري رسالتها تاني</p>
+    <p class="down">لسه في حكاية تحت ⬇</p>
+
+    <div class="orbit" aria-label="ثابت وهدى"><span>ثابت</span><b>❤</b><span>هدى</span></div>
+
+    <article class="rv"><h2>بقالنا سوا</h2><div class="big" id="days"></div><p>يوم من يوم الشبكة، وكل يوم فيهم ليه معنى عندي.</p></article>
+
+    <article class="rv"><h2>حكايتنا</h2>
+      <ol class="tl">
+        <li><b>27/8/2024</b><span>لبسنا الشبكة، وبقى اسمك جنب اسمي.</span></li>
+        <li><b>النهارده</b><span>بقولك إني لسه بختارك، وبحبك أكتر.</span></li>
+        <li><b>ليلة راس السنة</b><span>بنقفل 2026 ونفتح سنة فرحنا.</span></li>
+        <li><b>16/7/2027</b><span>فرحنا. أول يوم في بيتنا وحكايتنا الجديدة.</span></li>
+      </ol></article>
+
+    <article class="rv"><h2>حاجات بحبها فيكي</h2><p>دوسي على كل كارت</p>
+      <div class="flips" id="flips"></div></article>
+
+    <article class="rv"><h2>على حروف اسمك</h2>
+      <details><summary>هـ</summary><p>هنا قلبي لقى بيته، ومن يومها ما دوّرش<br>هدوء الدنيا في صوتك، وأنا من غيره ما بهداش</p></details>
+      <details><summary>د</summary><p>دخلتِ حياتي ونوّرتيها من غير ما تستأذني<br>دفا قلبك كفاية لو برد الدنيا لمسني</p></details>
+      <details><summary>ى</summary><p>يا ضحكة لما بتطلع، السما بتغير منها<br>يا أغلى حاجة عندي، وعمري ما أستغنى عنها</p></details></article>
+
+    <article class="rv"><h2>افتحي لما…</h2>
+      <details><summary>تكوني زعلانة</summary><p>حقك عليا حتى لو مش أنا السبب. كلميني، وأنا هسمعك للآخر.</p></details>
+      <details><summary>أوحشك</summary><p>أنا كمان وحشتيني، غالبًا أكتر. رنّي عليا دلوقتي.</p></details>
+      <details><summary>تكوني تعبانة</summary><p>ارتاحي وما تشيليش همّ. أنتِ مش لوحدِك، أنا معاكي.</p></details>
+      <details><summary>تكوني فرحانة</summary><p>احكيلي بسرعة! فرحتك عندي بفرحتين.</p></details>
+      <details><summary>تشكّي في حبي</summary><p>ارجعي للسما دي، واقري النجوم واحدة واحدة.</p></details></article>
+
+    <article class="rv"><p class="vow">هفضل جنبك، ومش هعمل الحاجات اللي بتضايقك،<br>وأوعدك إنك هتكوني أسعد حد في الدنيا<br>وأنتِ مع ثبوتك حبيبك ❤️</p></article>
+
+    <article class="rv"><h2>برطمان الكلام الحلو</h2><p id="jar" aria-live="polite">دوسي، وكل مرة هتطلعلك حاجة</p><button id="jarb">طلّعي ورقة 💌</button></article>
+
+    <article class="rv"><h2>آخر سؤال</h2><p>تكمّلي معايا العمر كله تحت نفس السما؟</p>
+      <div class="ans"><button id="y1">أيوه ❤️</button><button id="y2">أكيد طبعًا 💍</button></div>
+      <p class="love" id="yes" role="status"></p></article>
+  </div>
+</section>
+</main>
+<div id="card" hidden role="dialog" aria-modal="true" aria-labelledby="msg"><div><p id="msg"></p><button id="ok">كمّلي</button></div></div>
+<script>
+const $=id=>document.getElementById(id);
+/* [x, y, line drawn when this star opens, message] */
+const S=[
+[290,66,"", "أول نجمة لضحكتك.\nلما بتضحكي، الدنيا كلها بتحلو في عيني."],
+[330,132,"M290 66C300 90 332 104 330 132","وشكلك…\nمهما بصيتلك عمري ما أشبع."],
+[296,176,"M330 132C330 160 316 176 296 176","أنتِ أغلى حاجة أملكها،\nومفيش في الدنيا حاجة تساويكي."],
+[308,122,"M296 176C268 176 252 152 268 138C280 128 296 128 308 122","أنتِ مش بس حبيبتي،\nأنتِ نبض قلبي."],
+[214,176,"M296 176L214 176","27/8/2024\nيوم الشبكة، اليوم اللي بقيت فيه حكايتنا بجد."],
+[212,100,"M214 176C232 172 238 160 234 148C230 128 222 112 212 100","لو الزمن رجع بيا ألف مرة،\nهختارك أنتِ كل مرة."],
+[148,130,"","هـ : هواكي سكن قلبي ومالوش نية يمشي\nد : دنيتي من غيرك ليل من غير نجوم\nى : يا أحلى حاجة ربنا كتبها لي"],
+[106,148,"M148 130C132 116 104 126 106 148","أنتِ حياتي كلها،\nوكل حلم بحلمه لبكرة أنتِ أوله."],
+[128,206,"M106 148C108 168 142 170 140 188C139 200 136 203 128 206","لما الدنيا تضيق بيا،\nكفاية أفتكر إنك معايا."],
+[42,162,"M128 206C96 232 36 218 42 162","آخر نجمة: 16/7/2027،\nاليوم اللي هتبقي فيه مراتي.\nأحلى اختيار في حياتي."]];
+const NS="http://www.w3.org/2000/svg",sv=$("sv");
+const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const lines=S.map(s=>{if(!s[2])return null;const p=el("path",{d:s[2],class:"line",pathLength:1});sv.append(p);return p});
+let tries=0,next=0,cur=-1,ac;
+const stars=S.map((s,i)=>{
+  const g=el("g",{class:"star",tabindex:0,role:"button","aria-label":"نجمة "+(i+1),transform:`translate(${s[0]} ${s[1]})`});
+  g.append(el("circle",{r:17,fill:"transparent"}),el("path",{d:"M0-10L2.6-2.6 10 0 2.6 2.6 0 10-2.6 2.6-10 0-2.6-2.6Z"}));
+  g.onclick=()=>open(i);
+  g.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open(i)}};
+  sv.append(g);return g});
+stars[0].classList.add("next");
+function chime(f){try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.frequency.value=f;g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+1.2);o.connect(g).connect(ac.destination);o.start();o.stop(t+1.2)}catch(e){}}
+function open(i){
+  if(i>next)return;
+  cur=i;chime([523,587,659,784,880,1047,1175,1319,1568,2093][i]);
+  stars[i].classList.remove("next");stars[i].classList.add("lit");
+  lines[i]&&lines[i].classList.add("on");
+  $("msg").textContent=S[i][3];$("card").hidden=false;$("ok").focus();
+}
+$("ok").onclick=()=>{
+  $("card").hidden=true;
+  if(cur!==next)return;
+  next++;
+  if(next<S.length){stars[next].classList.add("next");return}
+  $("stars").classList.add("done");$("hint").textContent="اسمك مكتوب في السما ✨";$("end").hidden=false;
+  party=true;for(let k=0;k<5;k++)setTimeout(()=>burst(Math.random()*innerWidth,Math.random()*innerHeight*.6,35),k*400);[523,659,784,1047].forEach((f,k)=>setTimeout(()=>chime(f),k*220));
+};
+$("f").onsubmit=e=>{
+  e.preventDefault();
+  const v=$("pw").value.replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/\D/g,"");
+  if(v==="2782024"){$("lock").hidden=true;$("ask").hidden=false;chime(784);burst(innerWidth/2,innerHeight/2,90)}
+  else {$("f").classList.remove("shake");void $("f").offsetWidth;$("f").classList.add("shake")}
+  if(v!=="2782024")$("err").textContent=++tries===1?"افتكري تواريخنا المهمة":"كده ثابت يزعل 🥺";
+};
+$("go").onclick=()=>{$("ask").hidden=true;$("stars").hidden=false};
+
+/* extras */
+function burst(px,py,n){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  for(let k=0;k<n;k++){const s=document.createElement("span"),a=Math.random()*6.28,r=60+Math.random()*240;
+  s.className="fx";s.textContent=["❤️","✨","⭐","💖","🌸"][k%5];s.style.left=px+"px";s.style.top=py+"px";
+  s.style.setProperty("--x",Math.cos(a)*r+"px");s.style.setProperty("--y",Math.sin(a)*r+"px");document.body.append(s);setTimeout(()=>s.remove(),1700)}}
+addEventListener("pointerdown",e=>burst(e.clientX,e.clientY,4));
+$("days").textContent=Math.floor((Date.now()-new Date(2024,7,27))/864e5);
+[["😄","ضحكتك، بتغير مود يومي كله"],["👀","عينيكي لما بتبصيلي"],["🌷","شكلك، حلو في كل حالاتك"],["🤍","إن وجودك بيطمني"],["🏡","إني شايف بيتي معاكي"],["👑","إنك أغلى ما أملك"]].forEach(([a,b])=>{
+  const k=document.createElement("button");k.type="button";k.className="flip";k.innerHTML=`<i><span>${a}</span><span>${b}</span></i>`;
+  k.onclick=()=>{k.classList.toggle("on");chime(880)};$("flips").append(k)});
+const J=["أنتِ أحلى صدفة وأحسن اختيار","لو السما ليها قمر، أنا قمري أنتِ","وحشتيني وأنتِ بتقري ده","ضحكتك دي لوحدها عيد","أنا محظوظ بيكي","نفسي أكبر وأنتِ جنبي","أنتِ نبض قلبي","كل سنة وأنتِ حبيبتي","مفيش زيك اتنين","بحبك النهارده أكتر من امبارح"];let ji=0;
+$("jarb").onclick=e=>{const j=$("jar");j.textContent=J[ji++%J.length];j.animate([{opacity:0,transform:"scale(.5) rotate(-6deg)"},{opacity:1,transform:"none"}],500);chime(1047)};
+for(const id of ["y1","y2"])$(id).onclick=()=>{$("yes").textContent="مرحبًا بكِ رفيقتي إلى الأبد ❤️";let n=0;const t=setInterval(()=>{burst(Math.random()*innerWidth,Math.random()*innerHeight,30);chime(523+n*90);if(++n>7)clearInterval(t)},280)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".rv").forEach(a=>io.observe(a));
+
+/* sky */
+const c=$("bg"),x=c.getContext("2d");let party=false,dots=[],shots=[],W,H;
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;dots=Array.from({length:Math.min(220,W*H/4000)},()=>[Math.random()*W,Math.random()*H,Math.random()*1.4+.3,Math.random()*6]);if(still)draw(0)}
+function draw(t){
+  x.clearRect(0,0,W,H);x.fillStyle="#f4efff";
+  for(const d of dots){x.globalAlpha=.35+.35*Math.sin(t/700+d[3]);x.beginPath();x.arc(d[0],d[1],d[2],0,7);x.fill()}
+  if(Math.random()<(party?.07:.012))shots.push([Math.random()*W*1.3,Math.random()*H*.4,1]);
+  x.strokeStyle="#ffd98a";x.lineWidth=2;
+  shots=shots.filter(s=>s[2]>0);
+  for(const s of shots){x.globalAlpha=s[2];x.beginPath();x.moveTo(s[0],s[1]);x.lineTo(s[0]+45,s[1]-30);x.stroke();s[0]-=6;s[1]+=4;s[2]-=.015}
+  x.globalAlpha=1;if(!still)requestAnimationFrame(draw);
+}
+addEventListener("resize",size);size();if(!still)requestAnimationFrame(draw);
+</script>
+
+</body></html>
